@@ -1,0 +1,42 @@
+WEEKLY STORE REPORT, week starting 2025-03-10
+
+Country totals (USD)
+                net_sales  same_week_last_year  change_pct
+country                                                   
+China            666114.6             778073.7       -14.4
+France           324725.5             320958.6         1.2
+Germany          334259.3             368372.9        -9.3
+Portugal         252914.0             250344.0         1.0
+Spain            239260.1             300956.0       -20.5
+United Kingdom   136266.0             224543.3       -39.3
+United States    977424.8             819839.5        19.2
+
+Stores flagged: 18
+
+--- PROMPT TO PASTE INTO AN AI CHAT ---
+You are a retail operations analyst at Zara.
+Week starting 2025-03-10, compared with the week starting 2024-03-11. Money is in USD.
+Rules: sales alert if net sales change is below -10.0%; return alert if return rate is above 7.0% (returned units / sold units).
+For EACH store in the table, write a note to its manager of at most 60 words with:
+1) what happened, using only numbers from the table, 2) two checks to make this week, 3) no guessed causes stated as fact.
+Format: Store | Note
+
+           store        country  net_sales  same_week_last_year  change_pct  return_rate_pct                      reason
+        Store 北京          China    69889.4             203592.0       -65.7              5.9                  sales down
+   Store Sevilla          Spain    24622.1              61908.3       -60.2              5.1                  sales down
+   Store Bristol United Kingdom    21083.7              49537.5       -57.4              4.3                  sales down
+     Store Porto       Portugal    32184.8              73170.4       -56.0              5.3                  sales down
+    Store Madrid          Spain    58695.0             111866.4       -47.5              5.4                  sales down
+        Store 重庆          China    59378.9             108883.0       -45.5              7.3 sales down and high returns
+    Store Berlin        Germany    97611.4             170563.0       -42.8              6.4                  sales down
+Store Birmingham United Kingdom    25961.4              42238.5       -38.5              6.7                  sales down
+    Store London United Kingdom    47709.5              75571.1       -36.9              5.2                  sales down
+      Store Nice         France    43716.1              63684.0       -31.4              4.0                  sales down
+   Store Glasgow United Kingdom    23188.7              33112.6       -30.0              3.6                  sales down
+        Store 广州          China   124266.5             169769.1       -26.8              4.6                  sales down
+ Store Liverpool United Kingdom    18322.7              24083.6       -23.9              7.6 sales down and high returns
+     Store Paris         France    70586.0              91791.0       -23.1              5.2                  sales down
+   Store Hamburg        Germany    66498.9              82626.0       -19.5              4.3                  sales down
+  Store Zaragoza          Spain    49085.9              58633.4       -16.3              5.0                  sales down
+   Store Houston  United States   156112.4             184707.0       -15.5              4.0                  sales down
+ Store Guimarães       Portugal    47527.7              26344.7        80.4              7.7                high returns
